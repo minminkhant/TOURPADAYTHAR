@@ -1,2 +1,1 @@
-# TOURPADAYTHAR
 တိုးပဒေသာ 
